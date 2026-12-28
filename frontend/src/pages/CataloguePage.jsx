@@ -39,7 +39,7 @@ export default function CataloguePage() {
 
 
     useEffect(() => {
-        axios.get("http://localhost:5000/api/watchlist")
+        axios.get("https://movie-watchlist-production-f2f3fe53.up.railway.app/api/watchlist")
             .then((response) => {
                 const ids = response.data.map(item => item.movieId._id);
                 setWatchlistIds(ids);
@@ -49,7 +49,7 @@ export default function CataloguePage() {
 
 
     const addMovieToWatchlist = async (id) => {
-        const response = axios.post("http://localhost:5000/api/watchlist", { movieId: id });
+        const response = axios.post("https://movie-watchlist-production-f2f3fe53.up.railway.app/watchlist", { movieId: id });
         Toast.promise(response, {
             loading: "Loading in progress",
             success: "Added to Watchlist!",
