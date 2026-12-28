@@ -22,7 +22,7 @@ export default function WatchlistPage() {
 
 
     const refreshMovies = () => {
-        axios.get(`http://localhost:5000/api/watchlist`)
+        axios.get(`https://movie-watchlist-production-f2f3fe53.up.railway.app/api/watchlist`)
             .then((response) => {
                 setMovies(response.data);
                 setIsLoading(false)
@@ -40,7 +40,7 @@ export default function WatchlistPage() {
     }, [movies])
 
     const handleDelete = async (movieId) => {
-        const response =  axios.delete(`http://localhost:5000/api/watchlist/${movieId}`);
+        const response =  axios.delete(`https://movie-watchlist-production-f2f3fe53.up.railway.app/api/watchlist/${movieId}`);
 
         Toast.promise(response, {
             loading: "Loading in progress",
@@ -60,7 +60,7 @@ export default function WatchlistPage() {
     }
     const changeStateMovie = async (movieId) => {
         setIsLoading(true);
-        const response = axios.patch(`http://localhost:5000/api/watchlist/${movieId}`);
+        const response = axios.patch(`https://movie-watchlist-production-f2f3fe53.up.railway.app/api/watchlist/${movieId}`);
         Toast.promise(response, {
             loading: "Loading in progress",
             success: "Successfully updated.",
