@@ -14,7 +14,7 @@ const Login = () => {
     e.preventDefault();
     setIsLoading(true);
 
-    axios.post("http://localhost:5000/api/user", {
+    axios.post("https://movie-watchlist-production-f2f3fe53.up.railway.app/api/user", {
       email: email,
       password: password
     })
