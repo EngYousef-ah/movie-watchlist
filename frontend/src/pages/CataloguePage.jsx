@@ -49,7 +49,7 @@ export default function CataloguePage() {
 
 
     const addMovieToWatchlist = async (id) => {
-        const response = axios.post("https://movie-watchlist-production-f2f3fe53.up.railway.app/watchlist", { movieId: id });
+        const response = axios.post("https://movie-watchlist-production-f2f3fe53.up.railway.app/api/watchlist", { movieId: id });
         Toast.promise(response, {
             loading: "Loading in progress",
             success: "Added to Watchlist!",
