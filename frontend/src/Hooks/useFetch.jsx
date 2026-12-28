@@ -8,7 +8,7 @@ export default function useFetch(endPoint) {
 
     useEffect(() => {
 
-        axios.get(`http://localhost:5000/api/${endPoint}`)
+        axios.get(`https://movie-watchlist-production-f2f3fe53.up.railway.app/api/${endPoint}`)
             .then((response) => {
                 setData(response.data);
                 setLoading(true);
